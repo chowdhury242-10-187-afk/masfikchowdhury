@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masfik Chowdhury | English Student and Private Tutor</title>
+<meta name="description" content="Portfolio of Masfik Chowdhury, undergraduate student in English and private home tutor.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'] },
+  colors: { bg: 'var(--bg)', card: 'var(--card)', ink: 'var(--ink)', muted: 'var(--muted)', line: 'var(--line)', accent: 'var(--accent)' }
+}}};
+</script>
+<style>
+:root{--bg:#f8fafc;--card:#fff;--ink:#0f1e3d;--muted:#4b5a75;--line:#dbe2ec;--accent:#0f766e;color-scheme:light}
+.dark{--bg:#0a1326;--card:#111e38;--ink:#e8eefb;--muted:#a3b1cc;--line:#263654;--accent:#2dd4bf;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.sec{max-width:64rem;margin:0 auto;padding:4.5rem 1.25rem;border-top:1px solid var(--line)}
+.h2{font-size:1.875rem;font-weight:800;letter-spacing:-.02em;margin-bottom:2rem}
+.box{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:1.5rem;transition:transform .2s,border-color .2s}
+.box:hover{transform:translateY(-3px);border-color:var(--accent)}
+.field{width:100%;margin-top:.35rem;background:var(--bg);border:1px solid var(--line);border-radius:.5rem;padding:.7rem .85rem;font-weight:400}
+.ico{width:1.25rem;height:1.25rem;color:var(--accent);flex:none}
+</style>
+</head>
+<body class="bg-bg text-ink font-sans leading-relaxed antialiased">
+
+<header class="sticky top-0 z-20 bg-bg border-b border-line">
+  <nav class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between" aria-label="Main">
+    <a href="#home" class="font-extrabold">Masfik Chowdhury</a>
+    <div class="flex items-center gap-2">
+      <div id="menu" class="hidden md:flex absolute md:static top-16 inset-x-0 flex-col md:flex-row gap-4 md:gap-6 bg-bg border-b md:border-0 border-line p-5 md:p-0 md:mr-4 text-sm font-medium text-muted">
+        <a class="hover:text-accent" href="#about">About</a>
+        <a class="hover:text-accent" href="#experience">Experience</a>
+        <a class="hover:text-accent" href="#education">Education</a>
+        <a class="hover:text-accent" href="#skills">Skills</a>
+        <a class="hover:text-accent" href="#achievements">Achievements</a>
+        <a class="hover:text-accent" href="#contact">Contact</a>
+      </div>
+      <button id="theme" class="p-2 rounded-lg border border-line" aria-label="Switch between dark and light mode"><i data-lucide="sun-moon" class="ico"></i></button>
+      <button id="burger" class="md:hidden p-2 rounded-lg border border-line" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i data-lucide="menu" class="ico"></i></button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="max-w-5xl mx-auto px-5 py-16 md:py-24 grid md:grid-cols-[1fr_auto] items-center gap-12">
+ <div>
+  <h1 class="text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.05]">Masfik Chowdhury</h1>
+  <p class="mt-5 text-lg md:text-2xl font-semibold text-accent">Undergraduate Student in English | Private Home Tutor</p>
+  <p class="mt-5 max-w-xl text-lg text-muted">I study language and literature, and I help students understand difficult ideas one clear step at a time.</p>
+  <div class="mt-8 flex flex-wrap gap-3 font-semibold">
+    <a href="#contact" class="px-6 py-3 rounded-lg bg-ink text-bg hover:-translate-y-0.5 transition">Contact Me</a>
+    <a href="#experience" class="px-6 py-3 rounded-lg border border-ink hover:-translate-y-0.5 transition">View Experience</a>
+  </div>
+ </div>
+
+ <div class="justify-self-center rounded-full p-2 border-2 border-accent" style="box-shadow:0 0 48px -8px var(--accent)">
+  <!-- ADD YOUR PHOTO HERE:
+       Put your picture in the same folder as this HTML file and name it "profile.jpg",
+       or change src="profile.jpg" below to your file name or image link.
+       A square photo works best. Until then, an "MC" avatar is shown. -->
+  <img src="profile.jpg" alt="Portrait of Masfik Chowdhury" width="288" height="288"
+       class="w-60 h-60 lg:w-72 lg:h-72 rounded-full object-cover"
+       onerror="this.onerror=null;this.alt='Initials avatar of Masfik Chowdhury';this.src='data:image/svg+xml,'+encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 200 200\'><rect width=\'200\' height=\'200\' fill=\'#0f1e3d\'/><text x=\'100\' y=\'124\' text-anchor=\'middle\' font-family=\'sans-serif\' font-size=\'68\' font-weight=\'700\' fill=\'#5eead4\'>MC</text></svg>')">
+ </div>
+</section>
+
+<section id="about" class="sec grid md:grid-cols-[1fr_2fr] gap-x-10">
+  <h2 class="h2">About me</h2>
+  <div class="space-y-4 text-lg text-muted">
+    <p>I am a detail-oriented and motivated student pursuing a B.A. (Honours) in English at Daffodil International University, with five years of experience as a private home tutor.</p>
+    <p>I enjoy teaching and clear communication. I regularly attend seminars and workshops to broaden my perspective, build confidence and keep growing.</p>
+    <p>I am looking for an opportunity to apply my communication, mentoring and organizational abilities in a forward-thinking team.</p>
+  </div>
+</section>
+
+<section id="experience" class="sec">
+  <h2 class="h2">Experience</h2>
+  <article class="box">
+    <h3 class="text-xl font-bold">Private Home Tutor</h3>
+    <p class="text-muted">Self-employed, about 5 years</p>
+    <ul class="mt-5 space-y-3">
+      <li class="flex gap-3"><i data-lucide="user-check" class="ico mt-1"></i>Deliver structured one-to-one mentoring suited to each student’s needs and learning pace.</li>
+      <li class="flex gap-3"><i data-lucide="lightbulb" class="ico mt-1"></i>Simplify complex concepts to improve comprehension and build confidence.</li>
+      <li class="flex gap-3"><i data-lucide="clipboard-check" class="ico mt-1"></i>Support daily homework completion and exam preparation.</li>
+      <li class="flex gap-3"><i data-lucide="trending-up" class="ico mt-1"></i>Monitor progress, encourage disciplined study habits and keep communication clear and supportive.</li>
+    </ul>
+  </article>
+</section>
+
+<section id="education" class="sec">
+  <h2 class="h2">Education</h2>
+  <ol class="border-l-2 border-line ml-2 space-y-9">
+    <li class="relative pl-7"><span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-accent"></span>
+      <p class="font-semibold text-accent">2024 – Present</p><h3 class="text-xl font-bold">B.A. (Honours) in English</h3><p class="text-muted">Daffodil International University</p></li>
+    <li class="relative pl-7"><span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-bg border-2 border-accent"></span>
+      <p class="font-semibold text-accent">2022</p><h3 class="text-xl font-bold">Higher Secondary Certificate (HSC), Science</h3><p class="text-muted">Savar Laboratory College<br>GPA: 5.00/5.00</p></li>
+    <li class="relative pl-7"><span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-bg border-2 border-accent"></span>
+      <p class="font-semibold text-accent">2020</p><h3 class="text-xl font-bold">Secondary School Certificate (SSC), Science</h3><p class="text-muted">Ray Dakkhin Kohinoor Memorial High School<br>GPA: 4.50/5.00</p></li>
+  </ol>
+</section>
+
+<section id="skills" class="sec">
+  <h2 class="h2">Skills and languages</h2>
+  <div class="grid md:grid-cols-2 gap-10">
+    <div id="skillList" class="space-y-3"></div>
+    <div id="langList" class="space-y-6"></div>
+  </div>
+</section>
+
+<section id="achievements" class="sec">
+  <h2 class="h2">Achievements and interests</h2>
+  <div class="grid md:grid-cols-3 gap-4">
+    <div class="box"><i data-lucide="award" class="ico"></i><h3 class="mt-3 font-bold">Academic results</h3><p class="text-muted">Perfect GPA of 5.00 in HSC Science (2022) and 4.50 in SSC Science (2020).</p></div>
+    <div class="box"><i data-lucide="presentation" class="ico"></i><h3 class="mt-3 font-bold">Seminars and workshops</h3><p class="text-muted">Regular participant in university seminars, career sessions and professional development workshops.</p></div>
+    <div class="box"><i data-lucide="trophy" class="ico"></i><h3 class="mt-3 font-bold">Sports and games</h3><p class="text-muted">Cricket, especially competitive team play. Football for fitness and friendship. Chess for strategic thinking.</p></div>
+  </div>
+</section>
+
+<section id="contact" class="sec">
+  <h2 class="h2">Contact me</h2>
+  <div class="grid md:grid-cols-2 gap-10">
+    <ul class="space-y-5">
+      <li class="flex gap-3"><i data-lucide="mail" class="ico mt-1"></i><a class="hover:text-accent break-all" href="mailto:chowdhury242-10-187@diu.edu.bd">chowdhury242-10-187@diu.edu.bd</a></li>
+      <li class="flex gap-3"><i data-lucide="phone" class="ico mt-1"></i><a class="hover:text-accent" href="tel:+8801885797563">01885797563</a></li>
+      <li class="flex gap-3"><i data-lucide="map-pin" class="ico mt-1"></i><span>Ray Dakshin, Singair, Manikganj, Bangladesh</span></li>
+    </ul>
+    <form id="form" class="space-y-4 font-semibold text-sm">
+      <label class="block">Your name<input name="name" required class="field"></label>
+      <label class="block">Your email<input name="email" type="email" required class="field"></label>
+      <label class="block">Message<textarea name="message" rows="4" required class="field"></textarea></label>
+      <button class="px-6 py-3 rounded-lg bg-ink text-bg hover:-translate-y-0.5 transition">Open email to send</button>
+      <p id="status" class="font-normal text-muted" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-line py-8 text-center text-sm text-muted">© <span id="year">2026</span> Masfik Chowdhury. All rights reserved.</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+
+$('skillList').innerHTML = [
+  ['message-circle','Communication','Clear spoken and written English and Bangla'],
+  ['graduation-cap','Teaching and mentoring','Patient guidance and clear explanations'],
+  ['clock','Time management','Balancing coursework with tutoring'],
+  ['users','Teamwork','Group study, seminars and team sports'],
+  ['shuffle','Adaptability','Adjusting to different people and needs']
+].map(([i,t,d]) => `<div class="box flex gap-3 !p-4"><i data-lucide="${i}" class="ico mt-1"></i><div><h3 class="font-bold">${t}</h3><p class="text-sm text-muted">${d}</p></div></div>`).join('');
+
+$('langList').innerHTML = [
+  ['Bangla','Fluent (native)',100],['English','Fluent',85],['Hindi','Conversational',55],['Spanish','Basic comprehension, not yet spoken',20]
+].map(([n,l,v]) => `<div><div class="flex justify-between gap-3"><span class="font-bold">${n}</span><span class="text-sm text-muted text-right">${l}</span></div><div class="mt-2 h-2 rounded-full bg-line" aria-hidden="true"><div class="h-2 rounded-full bg-accent" style="width:${v}%"></div></div></div>`).join('');
+
+if (window.lucide) lucide.createIcons();
+
+const root = document.documentElement;
+let saved;
+try { saved = localStorage.getItem('theme'); } catch (e) {}
+root.classList.toggle('dark', saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+$('theme').onclick = () => {
+  const dark = root.classList.toggle('dark');
+  try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+};
+
+const setMenu = open => {
+  $('menu').classList.toggle('hidden', !open);
+  $('menu').classList.toggle('flex', open);
+  $('burger').setAttribute('aria-expanded', open);
+};
+$('burger').onclick = () => setMenu($('menu').classList.contains('hidden'));
+$('menu').onclick = e => { if (e.target.tagName === 'A') setMenu(false); };
+
+$('form').onsubmit = e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const subject = encodeURIComponent('Portfolio message from ' + f.get('name'));
+  const body = encodeURIComponent(f.get('message') + '\n\nReply to: ' + f.get('email'));
+  location.href = `mailto:chowdhury242-10-187@diu.edu.bd?subject=${subject}&body=${body}`;
+  $('status').textContent = 'Press send in your email app to deliver the message. If nothing opened, email me directly.';
+};
+$('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
